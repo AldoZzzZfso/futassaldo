@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Detector de frutas</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; margin: 0; padding: 24px; background: #111; color: #fff; }
+    button { font-size: 20px; padding: 16px 28px; border: 0; border-radius: 14px; background: #34c759; color: #fff; }
+    img { max-width: 100%; max-height: 50vh; margin-top: 20px; border-radius: 12px; }
+    #resultado { font-size: 26px; margin-top: 20px; }
+    #otros { color: #aaa; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>🍓 Detector de frutas</h1>
+  <button id="btn">Tomar foto</button>
+  <input type="file" id="foto" accept="image/*" capture="environment" hidden>
+  <br>
+  <img id="vista" hidden>
+  <div id="resultado">Cargando modelo...</div>
+  <div id="otros"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

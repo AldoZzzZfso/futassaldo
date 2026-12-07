@@ -1,0 +1,8 @@
+{
+  "name": "Detector de frutas",
+  "short_name": "Frutas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
